@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "touchreactnew30102025-main"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "touchreactnew30102025-main-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./connector"]
